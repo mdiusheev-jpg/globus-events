@@ -1,0 +1,1 @@
+{"fn": "BabyMonster_Promoting_drip_on_2024112.png", "ph": {"src": "img/babymonster.webp", "by": "https://www.youtube.com/@SBS_Radio", "lic": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:BabyMonster_Promoting_drip_on_2024112.png"}, "day": "2026-12-02"}
