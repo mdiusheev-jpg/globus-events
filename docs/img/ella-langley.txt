@@ -1,0 +1,1 @@
+{"fn": "Ella_Langley_2026_(cropped).jpg", "ph": {"src": "img/ella-langley.webp", "by": "Rick Munroe", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Ella_Langley_2026_(cropped).jpg"}, "day": "2026-12-05"}
