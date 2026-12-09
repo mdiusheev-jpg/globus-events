@@ -1,0 +1,1 @@
+{"fn": "Hayley_Williams_Ego_Nite_Woburn_MA_(cropped).png", "ph": {"src": "img/hayley-williams.webp", "by": "Riverparsons", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Hayley_Williams_Ego_Nite_Woburn_MA_(cropped).png"}, "day": "2026-12-09"}

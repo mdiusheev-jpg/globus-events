@@ -1,1 +1,1 @@
-{"fn": "Olivia_Dean_-_Sabrina_Carpenter_at_BST_Hyde_Park_-_20250706_-_115_(cropped)_(cropped).jpg", "ph": {"src": "img/olivia-dean.webp", "by": "Raph_PH", "lic": "CC BY 4.0", "page": "https://commons.wikimedia.org/wiki/File:Olivia_Dean_-_Sabrina_Carpenter_at_BST_Hyde_Park_-_20250706_-_115_(cropped)_(cropped).jpg"}, "day": "2026-11-25"}
+{"fn": "Olivia_Dean_New_Pop_Festival_2023.jpg", "ph": {"src": "img/olivia-dean.webp", "by": "Harald Krichel", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Olivia_Dean_New_Pop_Festival_2023.jpg"}, "day": "2026-12-09"}
