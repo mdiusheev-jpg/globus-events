@@ -1,0 +1,1 @@
+{"fn": "Pet_Shop_Boys_interview_2013_still.png", "ph": {"src": "img/pet-shop-boys.webp", "by": "The Sound Stage", "lic": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:Pet_Shop_Boys_interview_2013_still.png"}, "day": "2026-12-11"}
