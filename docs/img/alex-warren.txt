@@ -1,0 +1,1 @@
+{"fn": "Image_Alex_W_(cropped).jpg", "ph": {"src": "img/alex-warren.webp", "by": "Mike M. Cohen", "lic": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:Image_Alex_W_(cropped).jpg"}, "day": "2026-12-16"}
