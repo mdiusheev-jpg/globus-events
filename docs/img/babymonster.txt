@@ -1,1 +1,1 @@
-{"fn": "BabyMonster_Promoting_drip_on_2024112.png", "ph": {"src": "img/babymonster.webp", "by": "https://www.youtube.com/@SBS_Radio", "lic": "CC BY 3.0", "page": "https://commons.wikimedia.org/wiki/File:BabyMonster_Promoting_drip_on_2024112.png"}, "day": "2026-12-16"}
+{"fn": "Babymonster_Choom_World_Tour_-_Singapore_Day_1_(Group).jpg", "ph": {"src": "img/babymonster.webp", "by": "JoshLau", "lic": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Babymonster_Choom_World_Tour_-_Singapore_Day_1_(Group).jpg"}, "day": "2026-12-30"}
