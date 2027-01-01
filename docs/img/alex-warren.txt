@@ -1,1 +1,0 @@
-{"fn": "Alex_Warren_2026.jpg", "ph": {"src": "img/alex-warren.webp", "by": "LAxipo", "lic": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Alex_Warren_2026.jpg"}, "day": "2026-12-30"}
